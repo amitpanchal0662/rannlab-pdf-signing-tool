@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "dgSpecHash": "SknF3VHGvDI=",
+  "success": true,
+  "projectFilePath": "E:\\Assignment\\RannLab.PDFSigningTool\\RannLab.PDFSigningTool.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\AMIT PANCHAL\\.nuget\\packages\\bouncycastle.cryptography\\2.6.2\\bouncycastle.cryptography.2.6.2.nupkg.sha512",
+    "C:\\Users\\AMIT PANCHAL\\.nuget\\packages\\itext\\9.6.0\\itext.9.6.0.nupkg.sha512",
+    "C:\\Users\\AMIT PANCHAL\\.nuget\\packages\\itext.bouncy-castle-adapter\\9.6.0\\itext.bouncy-castle-adapter.9.6.0.nupkg.sha512",
+    "C:\\Users\\AMIT PANCHAL\\.nuget\\packages\\itext.commons\\9.6.0\\itext.commons.9.6.0.nupkg.sha512",
+    "C:\\Users\\AMIT PANCHAL\\.nuget\\packages\\itext7\\9.6.0\\itext7.9.6.0.nupkg.sha512",
+    "C:\\Users\\AMIT PANCHAL\\.nuget\\packages\\microsoft.dotnet.platformabstractions\\1.1.0\\microsoft.dotnet.platformabstractions.1.1.0.nupkg.sha512",
+    "C:\\Users\\AMIT PANCHAL\\.nuget\\packages\\microsoft.extensions.configuration\\10.0.8\\microsoft.extensions.configuration.10.0.8.nupkg.sha512",
+    "C:\\Users\\AMIT PANCHAL\\.nuget\\packages\\microsoft.extensions.configuration.abstractions\\10.0.8\\microsoft.extensions.configuration.abstractions.10.0.8.nupkg.sha512",
+    "C:\\Users\\AMIT PANCHAL\\.nuget\\packages\\microsoft.extensions.configuration.fileextensions\\10.0.8\\microsoft.extensions.configuration.fileextensions.10.0.8.nupkg.sha512",
+    "C:\\Users\\AMIT PANCHAL\\.nuget\\packages\\microsoft.extensions.configuration.json\\10.0.8\\microsoft.extensions.configuration.json.10.0.8.nupkg.sha512",
+    "C:\\Users\\AMIT PANCHAL\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\5.0.0\\microsoft.extensions.dependencyinjection.5.0.0.nupkg.sha512",
+    "C:\\Users\\AMIT PANCHAL\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\5.0.0\\microsoft.extensions.dependencyinjection.abstractions.5.0.0.nupkg.sha512",
+    "C:\\Users\\AMIT PANCHAL\\.nuget\\packages\\microsoft.extensions.dependencymodel\\10.0.2\\microsoft.extensions.dependencymodel.10.0.2.nupkg.sha512",
+    "C:\\Users\\AMIT PANCHAL\\.nuget\\packages\\microsoft.extensions.fileproviders.abstractions\\10.0.8\\microsoft.extensions.fileproviders.abstractions.10.0.8.nupkg.sha512",
+    "C:\\Users\\AMIT PANCHAL\\.nuget\\packages\\microsoft.extensions.fileproviders.physical\\10.0.8\\microsoft.extensions.fileproviders.physical.10.0.8.nupkg.sha512",
+    "C:\\Users\\AMIT PANCHAL\\.nuget\\packages\\microsoft.extensions.filesystemglobbing\\10.0.8\\microsoft.extensions.filesystemglobbing.10.0.8.nupkg.sha512",
+    "C:\\Users\\AMIT PANCHAL\\.nuget\\packages\\microsoft.extensions.logging\\5.0.0\\microsoft.extensions.logging.5.0.0.nupkg.sha512",
+    "C:\\Users\\AMIT PANCHAL\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\5.0.0\\microsoft.extensions.logging.abstractions.5.0.0.nupkg.sha512",
+    "C:\\Users\\AMIT PANCHAL\\.nuget\\packages\\microsoft.extensions.options\\5.0.0\\microsoft.extensions.options.5.0.0.nupkg.sha512",
+    "C:\\Users\\AMIT PANCHAL\\.nuget\\packages\\microsoft.extensions.primitives\\10.0.8\\microsoft.extensions.primitives.10.0.8.nupkg.sha512",
+    "C:\\Users\\AMIT PANCHAL\\.nuget\\packages\\serilog\\4.3.1\\serilog.4.3.1.nupkg.sha512",
+    "C:\\Users\\AMIT PANCHAL\\.nuget\\packages\\serilog.sinks.file\\7.0.0\\serilog.sinks.file.7.0.0.nupkg.sha512",
+    "C:\\Users\\AMIT PANCHAL\\.nuget\\packages\\system.security.cryptography.pkcs\\6.0.5\\system.security.cryptography.pkcs.6.0.5.nupkg.sha512",
+    "C:\\Users\\AMIT PANCHAL\\.nuget\\packages\\system.security.cryptography.xml\\6.0.2\\system.security.cryptography.xml.6.0.2.nupkg.sha512"
+  ],
+  "logs": []
+}

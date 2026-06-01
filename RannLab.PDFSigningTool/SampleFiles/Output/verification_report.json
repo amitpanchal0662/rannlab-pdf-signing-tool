@@ -1,0 +1,20 @@
+{
+  "PdfPath": "E:\\Assignment\\RannLab.PDFSigningTool\\SampleFiles\\Output\\signed_output.pdf",
+  "SignatureCount": 1,
+  "Signatures": [
+    {
+      "FieldName": "Signature1",
+      "DigestAlgorithm": "SHA256",
+      "SignerSubject": "C=IN,O=RannLab,CN=RannLab Test Signer",
+      "SignerThumbprint": "8A19A32296D8804C1C3ECC74097210972ACE8BFB86E5DEA610B9C692E935622A",
+      "IsIntact": true,
+      "IsTrusted": false,
+      "IsSigningTimeWithinValidity": true,
+      "CoversWholeDocument": true,
+      "SigningTime": "2026-06-01T15:32:21+05:30",
+      "CertValidFrom": "2026-06-01T10:02:20Z",
+      "CertValidTo": "2027-06-01T10:02:20Z"
+    }
+  ],
+  "VerifiedAt": "2026-06-01T10:02:21.4810601Z"
+}

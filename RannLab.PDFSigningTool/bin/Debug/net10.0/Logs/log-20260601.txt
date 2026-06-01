@@ -1,0 +1,73 @@
+2026-06-01 09:46:48.352 +05:30 [ERR] Error while generating certificate
+System.IO.DirectoryNotFoundException: Could not find a part of the path 'E:\Assignment\RannLab.PDFSigningTool\bin\Debug\net10.0\Certificates\testsigner.pfx'.
+   at Microsoft.Win32.SafeHandles.SafeFileHandle.CreateFile(String fullPath, FileMode mode, FileAccess access, FileShare share, FileOptions options)
+   at Microsoft.Win32.SafeHandles.SafeFileHandle.Open(String fullPath, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode)
+   at System.IO.File.OpenHandle(String path, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize)
+   at System.IO.File.WriteAllBytes(String path, ReadOnlySpan`1 bytes)
+   at System.IO.File.WriteAllBytes(String path, Byte[] bytes)
+   at RannLab.PDFSigningTool.Services.CertificateService.GenerateCertificate(String subject, String pfxPath, String cerPath, String password) in E:\Assignment\RannLab.PDFSigningTool\Services\CertificateService.cs:line 47
+   at Program.<Main>$(String[] args) in E:\Assignment\RannLab.PDFSigningTool\Program.cs:line 15
+2026-06-01 11:40:22.595 +05:30 [INF] Certificate generated successfully.
+2026-06-01 11:40:29.215 +05:30 [ERR] Error while processing PDF signing
+iText.Kernel.Exceptions.PdfException: Unknown PdfException.
+ ---> System.NotSupportedException: Either com.itextpdf:bouncy-castle-adapter or com.itextpdf:bouncy-castle-fips-adapter dependency must be added in order to use BouncyCastleFactoryCreator
+   at iText.Bouncycastleconnector.BouncyCastleDefaultFactory.CreateIDigest(String hashAlgorithm)
+   at iText.Kernel.Pdf.SmartModePdfObjectsSerializer..ctor()
+   --- End of inner exception stack trace ---
+   at iText.Kernel.Pdf.SmartModePdfObjectsSerializer..ctor()
+   at iText.Kernel.Pdf.PdfWriter..ctor(Stream os, WriterProperties properties)
+   at iText.Kernel.Pdf.PdfWriter..ctor(Stream os)
+   at iText.Signatures.PdfSigner..ctor(PdfReader reader, Stream outputStream, String path, StampingProperties properties)
+   at iText.Signatures.PdfSigner..ctor(PdfReader reader, Stream outputStream, StampingProperties properties)
+   at RannLab.PDFSigningTool.Services.PdfSigningService.SignPdf(String inputPdf, String outputPdf, String pfxPath, String password, String reason, String location, String contact) in E:\Assignment\RannLab.PDFSigningTool\Services\PdfSigningService.cs:line 26
+   at Program.<Main>$(String[] args) in E:\Assignment\RannLab.PDFSigningTool\Program.cs:line 62
+2026-06-01 11:43:29.782 +05:30 [INF] Certificate generated successfully.
+2026-06-01 11:49:54.154 +05:30 [INF] Certificate generated successfully.
+2026-06-01 11:54:11.414 +05:30 [ERR] Error while processing PDF signing
+iText.Kernel.Exceptions.PdfException: Unknown PdfException.
+ ---> System.NotSupportedException: Either com.itextpdf:bouncy-castle-adapter or com.itextpdf:bouncy-castle-fips-adapter dependency must be added in order to use BouncyCastleFactoryCreator
+   at iText.Bouncycastleconnector.BouncyCastleDefaultFactory.CreateIDigest(String hashAlgorithm)
+   at iText.Kernel.Pdf.SmartModePdfObjectsSerializer..ctor()
+   --- End of inner exception stack trace ---
+   at iText.Kernel.Pdf.SmartModePdfObjectsSerializer..ctor()
+   at iText.Kernel.Pdf.PdfWriter..ctor(Stream os, WriterProperties properties)
+   at iText.Kernel.Pdf.PdfWriter..ctor(Stream os)
+   at iText.Signatures.PdfSigner..ctor(PdfReader reader, Stream outputStream, String path, StampingProperties properties)
+   at iText.Signatures.PdfSigner..ctor(PdfReader reader, Stream outputStream, StampingProperties properties)
+   at RannLab.PDFSigningTool.Services.PdfSigningService.SignPdf(String inputPdf, String outputPdf, String pfxPath, String password, String reason, String location, String contact) in E:\Assignment\RannLab.PDFSigningTool\Services\PdfSigningService.cs:line 26
+   at Program.<Main>$(String[] args) in E:\Assignment\RannLab.PDFSigningTool\Program.cs:line 62
+2026-06-01 11:54:19.295 +05:30 [INF] Certificate generated successfully.
+2026-06-01 12:20:18.672 +05:30 [INF] Certificate generated successfully.
+2026-06-01 12:22:07.077 +05:30 [INF] Certificate generated successfully.
+2026-06-01 12:25:02.887 +05:30 [ERR] Error while processing PDF signing
+iText.Kernel.Exceptions.PdfException: Unknown PdfException.
+ ---> System.NotSupportedException: Either com.itextpdf:bouncy-castle-adapter or com.itextpdf:bouncy-castle-fips-adapter dependency must be added in order to use BouncyCastleFactoryCreator
+   at iText.Bouncycastleconnector.BouncyCastleDefaultFactory.CreateIDigest(String hashAlgorithm)
+   at iText.Kernel.Pdf.SmartModePdfObjectsSerializer..ctor()
+   --- End of inner exception stack trace ---
+   at iText.Kernel.Pdf.SmartModePdfObjectsSerializer..ctor()
+   at iText.Kernel.Pdf.PdfWriter..ctor(Stream os, WriterProperties properties)
+   at iText.Kernel.Pdf.PdfWriter..ctor(Stream os)
+   at iText.Signatures.PdfSigner..ctor(PdfReader reader, Stream outputStream, String path, StampingProperties properties)
+   at iText.Signatures.PdfSigner..ctor(PdfReader reader, Stream outputStream, StampingProperties properties)
+   at RannLab.PDFSigningTool.Services.PdfSigningService.SignPdf(String inputPdf, String outputPdf, String pfxPath, String password, String reason, String location, String contact) in E:\Assignment\RannLab.PDFSigningTool\Services\PdfSigningService.cs:line 26
+   at Program.<Main>$(String[] args) in E:\Assignment\RannLab.PDFSigningTool\Program.cs:line 67
+2026-06-01 12:25:12.048 +05:30 [INF] Certificate generated successfully.
+2026-06-01 12:32:25.971 +05:30 [INF] Certificate generated successfully.
+2026-06-01 12:34:40.541 +05:30 [ERR] Error while processing PDF signing
+iText.Kernel.Exceptions.PdfException: Unknown PdfException.
+ ---> System.NotSupportedException: Either com.itextpdf:bouncy-castle-adapter or com.itextpdf:bouncy-castle-fips-adapter dependency must be added in order to use BouncyCastleFactoryCreator
+   at iText.Bouncycastleconnector.BouncyCastleDefaultFactory.CreateIDigest(String hashAlgorithm)
+   at iText.Kernel.Pdf.SmartModePdfObjectsSerializer..ctor()
+   --- End of inner exception stack trace ---
+   at iText.Kernel.Pdf.SmartModePdfObjectsSerializer..ctor()
+   at iText.Kernel.Pdf.PdfWriter..ctor(Stream os, WriterProperties properties)
+   at iText.Kernel.Pdf.PdfWriter..ctor(Stream os)
+   at iText.Signatures.PdfSigner..ctor(PdfReader reader, Stream outputStream, String path, StampingProperties properties)
+   at iText.Signatures.PdfSigner..ctor(PdfReader reader, Stream outputStream, StampingProperties properties)
+   at RannLab.PDFSigningTool.Services.PdfSigningService.SignPdf(String inputPdf, String outputPdf, String pfxPath, String password, String reason, String location, String contact) in E:\Assignment\RannLab.PDFSigningTool\Services\PdfSigningService.cs:line 26
+   at Program.<Main>$(String[] args) in E:\Assignment\RannLab.PDFSigningTool\Program.cs:line 67
+2026-06-01 12:38:14.249 +05:30 [INF] Certificate generated successfully.
+2026-06-01 12:39:39.114 +05:30 [INF] Certificate generated successfully.
+2026-06-01 13:29:42.325 +05:30 [INF] Certificate generated successfully.
+2026-06-01 13:46:59.583 +05:30 [INF] Certificate generated successfully.

@@ -1,0 +1,97 @@
+2026-06-01 09:36:44.406 +05:30 [INF] Certificate generated successfully.
+2026-06-01 09:36:54.443 +05:30 [ERR] Error while generating certificate
+System.IO.IOException: E:\Assignment\RannLab.PDFSigningTool\input.pdf not found as file or resource.
+   at iText.IO.Source.RandomAccessSourceFactory.CreateByReadingToMemory(String filename)
+   at iText.IO.Source.RandomAccessSourceFactory.CreateBestSource(String filename)
+   at iText.Kernel.Pdf.PdfReader..ctor(String filename, ReaderProperties properties)
+   at iText.Kernel.Pdf.PdfReader..ctor(String filename)
+   at RannLab.PDFSigningTool.Services.PdfSigningService.SignPdf(String inputPdf, String outputPdf, String pfxPath, String password, String reason, String location, String contact) in E:\Assignment\RannLab.PDFSigningTool\Services\PdfSigningService.cs:line 24
+   at Program.<Main>$(String[] args) in E:\Assignment\RannLab.PDFSigningTool\Program.cs:line 39
+2026-06-01 09:39:06.072 +05:30 [INF] Certificate generated successfully.
+2026-06-01 09:39:06.198 +05:30 [ERR] Error while generating certificate
+System.IO.IOException: E:\Assignment\RannLab.PDFSigningTool\input.pdf not found as file or resource.
+   at iText.IO.Source.RandomAccessSourceFactory.CreateByReadingToMemory(String filename)
+   at iText.IO.Source.RandomAccessSourceFactory.CreateBestSource(String filename)
+   at iText.Kernel.Pdf.PdfReader..ctor(String filename, ReaderProperties properties)
+   at iText.Kernel.Pdf.PdfReader..ctor(String filename)
+   at RannLab.PDFSigningTool.Services.PdfSigningService.SignPdf(String inputPdf, String outputPdf, String pfxPath, String password, String reason, String location, String contact) in E:\Assignment\RannLab.PDFSigningTool\Services\PdfSigningService.cs:line 24
+   at Program.<Main>$(String[] args) in E:\Assignment\RannLab.PDFSigningTool\Program.cs:line 39
+2026-06-01 09:39:24.166 +05:30 [INF] Certificate generated successfully.
+2026-06-01 09:39:24.305 +05:30 [ERR] Error while generating certificate
+System.IO.IOException: E:\Assignment\RannLab.PDFSigningTool\input.pdf not found as file or resource.
+   at iText.IO.Source.RandomAccessSourceFactory.CreateByReadingToMemory(String filename)
+   at iText.IO.Source.RandomAccessSourceFactory.CreateBestSource(String filename)
+   at iText.Kernel.Pdf.PdfReader..ctor(String filename, ReaderProperties properties)
+   at iText.Kernel.Pdf.PdfReader..ctor(String filename)
+   at RannLab.PDFSigningTool.Services.PdfSigningService.SignPdf(String inputPdf, String outputPdf, String pfxPath, String password, String reason, String location, String contact) in E:\Assignment\RannLab.PDFSigningTool\Services\PdfSigningService.cs:line 24
+   at Program.<Main>$(String[] args) in E:\Assignment\RannLab.PDFSigningTool\Program.cs:line 39
+2026-06-01 09:52:19.733 +05:30 [INF] Certificate generated successfully.
+2026-06-01 09:52:19.859 +05:30 [ERR] Error while generating certificate
+System.IO.IOException: E:\Assignment\RannLab.PDFSigningTool\input.pdf not found as file or resource.
+   at iText.IO.Source.RandomAccessSourceFactory.CreateByReadingToMemory(String filename)
+   at iText.IO.Source.RandomAccessSourceFactory.CreateBestSource(String filename)
+   at iText.Kernel.Pdf.PdfReader..ctor(String filename, ReaderProperties properties)
+   at iText.Kernel.Pdf.PdfReader..ctor(String filename)
+   at RannLab.PDFSigningTool.Services.PdfSigningService.SignPdf(String inputPdf, String outputPdf, String pfxPath, String password, String reason, String location, String contact) in E:\Assignment\RannLab.PDFSigningTool\Services\PdfSigningService.cs:line 24
+   at Program.<Main>$(String[] args) in E:\Assignment\RannLab.PDFSigningTool\Program.cs:line 39
+2026-06-01 09:53:12.862 +05:30 [INF] Certificate generated successfully.
+2026-06-01 09:53:12.993 +05:30 [ERR] Error while generating certificate
+System.IO.IOException: E:\Assignment\RannLab.PDFSigningTool\input.pdf not found as file or resource.
+   at iText.IO.Source.RandomAccessSourceFactory.CreateByReadingToMemory(String filename)
+   at iText.IO.Source.RandomAccessSourceFactory.CreateBestSource(String filename)
+   at iText.Kernel.Pdf.PdfReader..ctor(String filename, ReaderProperties properties)
+   at iText.Kernel.Pdf.PdfReader..ctor(String filename)
+   at RannLab.PDFSigningTool.Services.PdfSigningService.SignPdf(String inputPdf, String outputPdf, String pfxPath, String password, String reason, String location, String contact) in E:\Assignment\RannLab.PDFSigningTool\Services\PdfSigningService.cs:line 24
+   at Program.<Main>$(String[] args) in E:\Assignment\RannLab.PDFSigningTool\Program.cs:line 39
+2026-06-01 13:57:40.332 +05:30 [INF] Certificate generated successfully.
+2026-06-01 13:57:40.947 +05:30 [ERR] Error while processing PDF signing
+System.IO.IOException: The process cannot access the file 'E:\Assignment\RannLab.PDFSigningTool\SampleFiles\Output\signed_output.pdf' because it is being used by another process.
+   at Microsoft.Win32.SafeHandles.SafeFileHandle.CreateFile(String fullPath, FileMode mode, FileAccess access, FileShare share, FileOptions options)
+   at Microsoft.Win32.SafeHandles.SafeFileHandle.Open(String fullPath, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode)
+   at System.IO.Strategies.OSFileStreamStrategy..ctor(String path, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode)
+   at System.IO.Strategies.FileStreamHelpers.ChooseStrategyCore(String path, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access)
+   at RannLab.PDFSigningTool.Services.PdfSigningService.SignPdf(String inputPdf, String outputPdf, String pfxPath, String password, String reason, String location, String contact) in E:\Assignment\RannLab.PDFSigningTool\Services\PdfSigningService.cs:line 94
+   at Program.<Main>$(String[] args) in E:\Assignment\RannLab.PDFSigningTool\Program.cs:line 161
+2026-06-01 13:59:08.057 +05:30 [INF] Certificate generated successfully.
+2026-06-01 13:59:08.241 +05:30 [ERR] Error while processing PDF signing
+System.IO.IOException: The process cannot access the file 'E:\Assignment\RannLab.PDFSigningTool\SampleFiles\Output\signed_output.pdf' because it is being used by another process.
+   at Microsoft.Win32.SafeHandles.SafeFileHandle.CreateFile(String fullPath, FileMode mode, FileAccess access, FileShare share, FileOptions options)
+   at Microsoft.Win32.SafeHandles.SafeFileHandle.Open(String fullPath, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode)
+   at System.IO.Strategies.OSFileStreamStrategy..ctor(String path, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode)
+   at System.IO.Strategies.FileStreamHelpers.ChooseStrategyCore(String path, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access)
+   at RannLab.PDFSigningTool.Services.PdfSigningService.SignPdf(String inputPdf, String outputPdf, String pfxPath, String password, String reason, String location, String contact) in E:\Assignment\RannLab.PDFSigningTool\Services\PdfSigningService.cs:line 94
+   at Program.<Main>$(String[] args) in E:\Assignment\RannLab.PDFSigningTool\Program.cs:line 161
+2026-06-01 13:59:36.710 +05:30 [INF] Certificate generated successfully.
+2026-06-01 14:00:37.404 +05:30 [INF] Certificate generated successfully.
+2026-06-01 14:00:37.964 +05:30 [INF] PDF signed successfully. Output: E:\Assignment\RannLab.PDFSigningTool\SampleFiles\Output\signed_output.pdf
+2026-06-01 14:00:38.216 +05:30 [INF] Verification complete. Report saved to E:\Assignment\RannLab.PDFSigningTool\SampleFiles\Output\verification_report.json
+2026-06-01 14:01:58.338 +05:30 [INF] Certificate generated successfully.
+2026-06-01 14:01:58.886 +05:30 [INF] PDF signed successfully. Output: E:\Assignment\RannLab.PDFSigningTool\SampleFiles\Output\signed_output.pdf
+2026-06-01 14:01:59.016 +05:30 [INF] Verification complete. Report saved to E:\Assignment\RannLab.PDFSigningTool\SampleFiles\Output\verification_report.json
+2026-06-01 15:21:40.685 +05:30 [INF] Certificate generated successfully.
+2026-06-01 15:21:40.997 +05:30 [ERR] Error while processing PDF signing
+System.IO.IOException: The process cannot access the file 'E:\Assignment\RannLab.PDFSigningTool\SampleFiles\Output\signed_output.pdf' because it is being used by another process.
+   at Microsoft.Win32.SafeHandles.SafeFileHandle.CreateFile(String fullPath, FileMode mode, FileAccess access, FileShare share, FileOptions options)
+   at Microsoft.Win32.SafeHandles.SafeFileHandle.Open(String fullPath, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode)
+   at System.IO.Strategies.OSFileStreamStrategy..ctor(String path, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode)
+   at System.IO.Strategies.FileStreamHelpers.ChooseStrategyCore(String path, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access)
+   at RannLab.PDFSigningTool.Services.PdfSigningService.SignPdf(String inputPdf, String outputPdf, String pfxPath, String password, String reason, String location, String contact) in E:\Assignment\RannLab.PDFSigningTool\Services\PdfSigningService.cs:line 66
+   at Program.<Main>$(String[] args) in E:\Assignment\RannLab.PDFSigningTool\Program.cs:line 69
+2026-06-01 15:22:18.300 +05:30 [INF] Certificate generated successfully.
+2026-06-01 15:22:19.251 +05:30 [INF] PDF signed successfully. Output: E:\Assignment\RannLab.PDFSigningTool\SampleFiles\Output\signed_output.pdf
+2026-06-01 15:22:19.609 +05:30 [INF] Verification complete. Report saved to E:\Assignment\RannLab.PDFSigningTool\SampleFiles\Output\verification_report.json
+2026-06-01 15:29:10.804 +05:30 [INF] Certificate generated successfully.
+2026-06-01 15:29:12.052 +05:30 [INF] PDF signed successfully. Output: E:\Assignment\RannLab.PDFSigningTool\SampleFiles\Output\signed_output.pdf
+2026-06-01 15:29:12.116 +05:30 [WRN] Second signing attempt blocked: PDF already contains 1 signature(s). Re-signing is not permitted. Existing signatures: Signature1. To add another signature, use a new unsigned PDF.
+2026-06-01 15:29:12.219 +05:30 [INF] Verification complete. Report saved to E:\Assignment\RannLab.PDFSigningTool\SampleFiles\Output\verification_report.json
+2026-06-01 15:30:49.105 +05:30 [INF] Certificate generated successfully.
+2026-06-01 15:30:49.645 +05:30 [INF] PDF signed successfully. Output: E:\Assignment\RannLab.PDFSigningTool\SampleFiles\Output\signed_output.pdf
+2026-06-01 15:30:49.705 +05:30 [WRN] Second signing attempt blocked: PDF already contains 1 signature(s). Re-signing is not permitted. Existing signatures: Signature1. To add another signature, use a new unsigned PDF.
+2026-06-01 15:30:49.788 +05:30 [INF] Verification complete. Report saved to E:\Assignment\RannLab.PDFSigningTool\SampleFiles\Output\verification_report.json
+2026-06-01 15:32:20.843 +05:30 [INF] Certificate generated successfully.
+2026-06-01 15:32:21.385 +05:30 [INF] PDF signed successfully. Output: E:\Assignment\RannLab.PDFSigningTool\SampleFiles\Output\signed_output.pdf
+2026-06-01 15:32:21.435 +05:30 [WRN] Second signing attempt blocked: PDF already contains 1 signature(s). Re-signing is not permitted. Existing signatures: Signature1. To add another signature, use a new unsigned PDF.
+2026-06-01 15:32:21.518 +05:30 [INF] Verification complete. Report saved to E:\Assignment\RannLab.PDFSigningTool\SampleFiles\Output\verification_report.json
